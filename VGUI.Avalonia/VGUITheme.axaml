@@ -21,26 +21,26 @@
                              BorderBrush="#889180"
                              Background="{TemplateBinding Background}">
                         
-                    <Border BorderThickness="0,1,0,0"
-                             BorderBrush="#889180"
-                             Background="{TemplateBinding Background}">
+                        <Border BorderThickness="0,1,0,0"
+                                 BorderBrush="#889180"
+                                 Background="{TemplateBinding Background}">
                         
-                    <Border BorderThickness="0,0,1,0"
-                             BorderBrush="#282e22"
-                             Background="{TemplateBinding Background}">
+                            <Border BorderThickness="0,0,1,0"
+                                     BorderBrush="#282e22"
+                                     Background="{TemplateBinding Background}">
                         
-                    <Border BorderThickness="0,0,0,1"
-                             BorderBrush="#282e22"
-                             Background="{TemplateBinding Background}"
-                             Padding="{TemplateBinding Padding}">
-                        <ContentPresenter
-                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
-                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
-                        Content="{TemplateBinding Content}"
-                        />
-                    </Border>
-                    </Border>
-                    </Border>
+                                <Border BorderThickness="0,0,0,1"
+                                         BorderBrush="#282e22"
+                                         Background="{TemplateBinding Background}"
+                                         Padding="{TemplateBinding Padding}">
+                                        <ContentPresenter
+                                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                        Content="{TemplateBinding Content}"
+                                        />
+                                </Border>
+                            </Border>
+                        </Border>
                     </Border>
                 </ControlTemplate>
             </Setter.Value>
@@ -55,31 +55,31 @@
                              BorderBrush="#282e22"
                              Background="{TemplateBinding Background}">
                         
-                    <Border BorderThickness="0,1,0,0"
-                             BorderBrush="#282e22"
-                             Background="{TemplateBinding Background}">
+                        <Border BorderThickness="0,1,0,0"
+                                 BorderBrush="#282e22"
+                                 Background="{TemplateBinding Background}">
                         
-                    <Border BorderThickness="0,0,1,0"
-                             BorderBrush="#889180"
-                             Background="{TemplateBinding Background}"
-                             >
+                            <Border BorderThickness="0,0,1,0"
+                                     BorderBrush="#889180"
+                                     Background="{TemplateBinding Background}"
+                                     >
                         
-                    <Border BorderThickness="0,0,0,1"
-                             BorderBrush="#889180"
-                             Background="{TemplateBinding Background}"
-                             Padding="{TemplateBinding Padding}">
-                        <ContentPresenter 
-                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
-                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
-                        Content="{TemplateBinding Content}"
-                        >
-                            <ContentPresenter.RenderTransform>
-								<TranslateTransform X="0" Y="2"></TranslateTransform>
-                            </ContentPresenter.RenderTransform>
-                           </ContentPresenter>
-                    </Border>
-                    </Border>
-                    </Border>
+                                <Border BorderThickness="0,0,0,1"
+                                         BorderBrush="#889180"
+                                         Background="{TemplateBinding Background}"
+                                         Padding="{TemplateBinding Padding}"
+                                         >
+                                    <ContentPresenter 
+                                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                                        Content="{TemplateBinding Content}">
+                                        <ContentPresenter.RenderTransform>
+								            <TranslateTransform X="0" Y="2"></TranslateTransform>
+                                        </ContentPresenter.RenderTransform>
+                                    </ContentPresenter>
+                                </Border>
+                            </Border>
+                        </Border>
                     </Border>
                 </ControlTemplate>
             </Setter.Value>
