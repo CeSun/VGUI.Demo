@@ -1,0 +1,89 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        x:Class="VGUI.Avalonia.VGUITheme"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Design.PreviewWith>
+    <Border Padding="20">
+        <Button>Hello VGUI</Button>
+    </Border>
+  </Design.PreviewWith>
+    <Style Selector="Button">
+		<Setter Property="MinHeight" Value="22"/>
+		<Setter Property="MinWidth" Value="60"/>
+        <Setter Property="Background" Value="#4c5844"/>
+        <Setter Property="Foreground" Value="#ffffff"></Setter>
+        <Setter Property="FontSize" Value="14"></Setter>
+        <Setter Property="Padding" Value="4"></Setter>
+        <Setter Property="VerticalAlignment" Value="Center"></Setter>
+         <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Border BorderThickness="1,0,0,0"
+                             BorderBrush="#889180"
+                             Background="{TemplateBinding Background}">
+                        
+                    <Border BorderThickness="0,1,0,0"
+                             BorderBrush="#889180"
+                             Background="{TemplateBinding Background}">
+                        
+                    <Border BorderThickness="0,0,1,0"
+                             BorderBrush="#282e22"
+                             Background="{TemplateBinding Background}">
+                        
+                    <Border BorderThickness="0,0,0,1"
+                             BorderBrush="#282e22"
+                             Background="{TemplateBinding Background}"
+                             Padding="{TemplateBinding Padding}">
+                        <ContentPresenter
+                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                        Content="{TemplateBinding Content}"
+                        />
+                    </Border>
+                    </Border>
+                    </Border>
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style Selector="Button:pressed">
+         <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Border BorderThickness="1,0,0,0"
+                             BorderBrush="#282e22"
+                             Background="{TemplateBinding Background}">
+                        
+                    <Border BorderThickness="0,1,0,0"
+                             BorderBrush="#282e22"
+                             Background="{TemplateBinding Background}">
+                        
+                    <Border BorderThickness="0,0,1,0"
+                             BorderBrush="#889180"
+                             Background="{TemplateBinding Background}"
+                             >
+                        
+                    <Border BorderThickness="0,0,0,1"
+                             BorderBrush="#889180"
+                             Background="{TemplateBinding Background}"
+                             Padding="{TemplateBinding Padding}">
+                        <ContentPresenter 
+                        HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                        VerticalAlignment="{TemplateBinding VerticalContentAlignment}"
+                        Content="{TemplateBinding Content}"
+                        >
+                            <ContentPresenter.RenderTransform>
+								<TranslateTransform X="0" Y="2"></TranslateTransform>
+                            </ContentPresenter.RenderTransform>
+                           </ContentPresenter>
+                    </Border>
+                    </Border>
+                    </Border>
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+  <!-- Add Styles Here -->
+</Styles>

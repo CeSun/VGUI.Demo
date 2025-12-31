@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Demo/">
+    <Project Path="VGUI.Demo.Android/VGUI.Demo.Android.csproj" />
+    <Project Path="VGUI.Demo.Browser/VGUI.Demo.Browser.csproj" />
+    <Project Path="VGUI.Demo.Desktop/VGUI.Demo.Desktop.csproj" />
+    <Project Path="VGUI.Demo.iOS/VGUI.Demo.iOS.csproj" />
+    <Project Path="VGUI.Demo/VGUI.Demo.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="VGUI.Avalonia/VGUI.Avalonia.csproj" />
+</Solution>
